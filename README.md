@@ -136,7 +136,6 @@ Once running, access the services:
 * **Grafana Dashboards**: [http://localhost:3000](http://localhost:3000) (Default Credentials: `admin` / `admin`)
 
 ---
-
 ## Architecture Topology & Distributed Components
 
 NetWatch deploys as an active-standby pair of identical application instances (`replica-1` and `replica-2`) backed by a PostgreSQL database and an integrated observability suite.
