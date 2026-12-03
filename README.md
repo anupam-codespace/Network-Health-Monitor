@@ -112,7 +112,7 @@ Production monitoring systems frequently suffer from three architectural failure
 
 NetWatch resolves these challenges by uniting Python 3.12 asynchronous I/O, PostgreSQL session-level advisory locks, database-native `LISTEN`/`NOTIFY` event buses, and a pure vanilla JavaScript operations interface totaling under 100 KB with zero external frontend runtime dependencies.
 
----
+--_
 
 ## 3-Command Quick Start
 
