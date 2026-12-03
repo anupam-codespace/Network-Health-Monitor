@@ -101,7 +101,6 @@ flowchart LR
 ```
 
 ---
-
 ## Executive Overview
 
 Production monitoring systems frequently suffer from three architectural failure modes:
