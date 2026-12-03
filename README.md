@@ -225,7 +225,6 @@ sequenceDiagram
     R1-->>UI: Server-Sent Events stream (/api/stream)
     UI->>UI: Update SVG chart, phase cards, status chips
 ```
-
 ### Step-by-Step Flow Explanation
 
 1. **Advisory Lock Election**:
