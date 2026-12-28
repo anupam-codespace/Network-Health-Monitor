@@ -4,13 +4,16 @@ This guide walks through deploying the NetWatch cluster in production on a singl
 
 ---
 
+
 ## Architecture in Production
+
 
 On a Linux VPS, NetWatch runs as a containerized stack managed by `systemd`:
 * **PostgreSQL 16**: Relational storage, advisory lock leader election, and `LISTEN`/`NOTIFY` real-time bus.
 * **replica-1 (:8001)** & **replica-2 (:8002)**: Dual application replicas running the identical codebase. The elected leader runs probes; both serve the dashboard SPA, REST API, and Server-Sent Events stream.
 * **Prometheus (:9090)**: Automated telemetry scraper polling `/metrics` from both replicas every 5 seconds.
 * **Grafana (:3000)**: Pre-provisioned dashboards visualizing latencies, success rates, leader status, and cert expiry.
+
 
 ```
                     Internet / Operators
