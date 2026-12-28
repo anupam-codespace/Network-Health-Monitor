@@ -34,6 +34,7 @@ export default function () {
     'summary has targets': (r) => r.json('total_targets') !== undefined,
   });
 
+  
   // 2. GET /api/results
   const resResults = http.get(`${BASE_URL}/api/results?limit=20`, { headers });
   check(resResults, {
@@ -41,12 +42,14 @@ export default function () {
     'results is array': (r) => Array.isArray(r.json('items') || r.json()),
   });
 
+  
   // 3. GET /api/targets
   const resTargets = http.get(`${BASE_URL}/api/targets`, { headers });
   check(resTargets, {
     'targets status is 200': (r) => r.status === 200,
   });
 
+  
   sleep(0.1);
 }
 
