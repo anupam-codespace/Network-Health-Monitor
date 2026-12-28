@@ -1,8 +1,10 @@
 import http from 'k6/http';
 import { check, sleep } from 'k6';
 
+
 const BASE_URL = __ENV.TARGET_URL || 'http://127.0.0.1:8001';
 const VIEWER_KEY = __ENV.VIEWER_API_KEY || 'netwatch-viewer-secret-key-456';
+
 
 export const options = {
   stages: [
@@ -17,10 +19,12 @@ export const options = {
   summaryTrendStats: ['avg', 'min', 'med', 'max', 'p(95)', 'p(99)'],
 };
 
+
 const headers = {
   'X-API-Key': VIEWER_KEY,
   'Accept': 'application/json',
 };
+
 
 export default function () {
   // 1. GET /api/summary
