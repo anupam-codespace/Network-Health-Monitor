@@ -5,6 +5,7 @@ After=docker.service network-online.target
 Requires=docker.service
 Wants=network-online.target
 
+
 [Service]
 Type=exec
 WorkingDirectory=/opt/netwatch
@@ -16,8 +17,10 @@ RestartSec=10s
 TimeoutStartSec=180s
 TimeoutStopSec=30s
 
+
 # Environment configuration
 EnvironmentFile=-/opt/netwatch/.env
+
 
 # Security Hardening Directives
 NoNewPrivileges=true
@@ -29,6 +32,7 @@ ProtectKernelTunables=true
 ProtectControlGroups=true
 LockPersonality=true
 RestrictRealtime=true
+
 
 [Install]
 WantedBy=multi-user.target
