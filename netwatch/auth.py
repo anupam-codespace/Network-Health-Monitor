@@ -28,7 +28,6 @@ async def seed_api_keys(session: AsyncSession) -> None:
     admin_hash = hash_api_key(settings.admin_api_key)
     viewer_hash = hash_api_key(settings.viewer_api_key)
 
-    # Check and insert admin key
     admin_exists = await session.scalar(select(ApiKey).where(ApiKey.key_hash == admin_hash))
     if not admin_exists:
         session.add(
