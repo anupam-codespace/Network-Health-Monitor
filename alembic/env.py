@@ -16,7 +16,6 @@ if config.config_file_name is not None:
 
 target_metadata = Base.metadata
 
-# Inject database URL from settings into Alembic config dynamically
 config.set_main_option("sqlalchemy.url", settings.database_url)
 
 
