@@ -104,6 +104,5 @@ def require_role(required_role: Role):
     return _role_checker
 
 
-# Convenient dependencies for route handlers
 require_admin = require_role(Role.ADMIN)
 require_viewer = require_role(Role.VIEWER)
