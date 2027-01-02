@@ -38,7 +38,6 @@ async def seed_api_keys(session: AsyncSession) -> None:
             )
         )
 
-    # Check and insert viewer key
     viewer_exists = await session.scalar(select(ApiKey).where(ApiKey.key_hash == viewer_hash))
     if not viewer_exists:
         session.add(
